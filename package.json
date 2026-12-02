@@ -1,0 +1,58 @@
+{
+  "name": "dsh-mobile-wechat",
+  "version": "0.1.42",
+  "description": "DSH 手机端界面：会话列表、聊天页、任务组、技能、用量、我——只在手机窄屏生效，PC 端保持原样。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "mobile",
+    "responsive"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "client",
+    "assets",
+    "skills",
+    "docs",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "license": "MIT",
+  "icon": "assets/icon.svg",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "dsh": ">=0.1.0-rc.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jamesZrc/dsh-mobile-wechat.git"
+  },
+  "homepage": "https://github.com/jamesZrc/dsh-mobile-wechat#readme",
+  "bugs": {
+    "url": "https://github.com/jamesZrc/dsh-mobile-wechat/issues"
+  },
+  "author": "jamesZrc",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "check": "node tools/build.mjs --check",
+    "screenshots": "node tools/shots.mjs"
+  }
+}

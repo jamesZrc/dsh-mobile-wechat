@@ -1,0 +1,4 @@
+# dsh-mobile-wechat bundle patch: inserts the Host half into a profile layer.
+- insert:
+    - id: mobile-wechat
+      name: dsh-mobile-wechat
